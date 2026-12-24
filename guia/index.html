@@ -111,7 +111,7 @@
   body.light .bad{color:#a83426}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px 6px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -126,7 +126,7 @@
   <div class="links">
     <a class="sec" href="#fluxo">Como funciona</a>
     <a class="sec" href="#guia">Guia de uso</a>
-    <a class="sec" href="#custos">Custos</a>
+    <a class="sec" href="#precos">Custos</a>
     <a class="sec" href="#brasil">Brasil</a>
     <a class="sec" href="#kit">Kit</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -152,7 +152,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Este é um kit gratuito para quem vende para empresas e quer prospectar sem disparar e-mail para lista fria. A ideia é procurar <strong>sinais</strong>, ou seja, acontecimentos públicos que mostram que uma empresa pode precisar de você agora (uma vaga aberta, um produto lançado, um diretor novo), e só então achar a pessoa que decide e escrever uma mensagem que cita esse sinal. O Claude Code faz o trabalho pesado usando o Clay (uma plataforma de dados de empresas e contatos) e entrega uma planilha para você revisar. Você precisa do Claude Code, de uma conta no Clay (tem plano grátis e teste) e de uma tarde para preencher o contexto do seu negócio.</p>
 </div></section><section id="video" data-gv-secao><div class="wrap"><p style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amb,var(--fill,#FACC15));margin:0 0 6px">Vídeos</p><h2>Veja o projeto em vídeo</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
@@ -305,7 +305,7 @@ taxa de spam abaixo de 0,3% (regra do Gmail para remetentes)</pre>
   </div></div>
 </div></section>
 
-<section id="custos"><div class="wrap">
+<section id="precos"><div class="wrap">
   <span class="chip">Custos</span>
   <h2>Quanto custa começar</h2>
   <p class="sub">Do lado do Clay, dá para aprender o fluxo inteiro sem pagar nada. O Claude Code, o orquestrador, precisa de uma assinatura paga do Claude (<a href="https://claude.com/pricing" target="_blank" rel="noopener">planos</a>). Os números abaixo são da documentação pública do Clay, conferidos em 01/11/2026. Preço muda: confira antes de assinar.</p>
@@ -374,25 +374,54 @@ taxa de spam abaixo de 0,3% (regra do Gmail para remetentes)</pre>
   </div>
 </div></section>
 
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">O que gasta IA</span>
+<h2>Quanto custa a parte de IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Você precisa de uma assinatura paga do Claude e de uma conta no Clay, que cobra por créditos: o plano grátis dá 100 por mês (conferido em 1º de novembro de 2026). Para enviar os e-mails, pode haver gasto com domínio e ferramenta de envio.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O Claude Code lê seu contexto, comanda o Clay, escreve as mensagens e monta a planilha. Isso gasta o limite do seu plano do Claude.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O kit é só de arquivos de texto. Baixar, preencher o contexto, ajustar os sinais e revisar a planilha à mão não gasta IA.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>O Clay busca empresas, sinais, pessoas e e-mails e gasta créditos da sua conta. O teste de 14 dias dá 1.000 créditos.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Preencher o contexto do negócio e ajustar os sinais</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Comandar o fluxo, passo a passo ou de uma vez com o /goal</td><td data-l="Quem faz">🧠 Claude Code</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Buscar empresas e monitorar vagas abertas</td><td data-l="Quem faz">🔌 Clay</td><td data-l="O que gasta">créditos do Clay</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Pesquisar lançamentos com a coluna de agente de IA</td><td data-l="Quem faz">🔌 Clay (agente de IA)</td><td data-l="O que gasta">créditos do Clay</td><td data-l="Onde se troca o modelo">o kit não define o modelo; a coluna roda no Clay</td></tr>
+<tr><td data-l="Etapa">Achar quem decide e o e-mail, só em empresa com sinal</td><td data-l="Quem faz">🔌 Clay</td><td data-l="O que gasta">créditos do Clay</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Escrever as mensagens e gerar a planilha</td><td data-l="Quem faz">🧠 Claude Code</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Revisar a planilha e corrigir as mensagens</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Importar na ferramenta de envio e mandar aos poucos</td><td data-l="Quem faz">🙋 você, com a ferramenta de envio</td><td data-l="O que gasta">pode cobrar à parte</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O que mais encarece é rodar muitas linhas no Clay: o kit manda testar 10 antes e pedir seu "pode" a cada passo pago. O plano Launch do Clay sai a partir de US$ 185/mês (conferido em 1º de novembro de 2026); confira o preço no site oficial.</p>
+</div></section>
+
 <section id="kit"><div class="wrap">
-  <span class="chip">Kit para baixar</span>
-  <h2>O que vem no kit</h2>
-  <p class="sub">Tudo em texto simples, para copiar para a pasta do seu projeto e editar.</p>
-  <div class="tblwrap"><table class="tbl">
-    <tr><th>Arquivo</th><th>Para que serve</th></tr>
-    <tr><td><code>CLAUDE.md</code></td><td>Regras do agente: não gastar crédito sem pedir, 10 linhas antes, condição de execução, revisão humana, opt-out, LGPD.</td></tr>
-    <tr><td><code>contexto/</code></td><td>6 modelos (perfil do negócio, oferta, casos, provas, FAQ, tom de voz) + <code>exemplo/</code> com uma empresa fictícia.</td></tr>
-    <tr><td><code>prompts/goal-prospeccao.md</code></td><td>Prompt para <code>/goal</code> com linha de chegada verificável.</td></tr>
-    <tr><td><code>prompts/passo-a-passo.md</code></td><td>Um prompt em português para cada um dos 7 passos.</td></tr>
-    <tr><td><code>sinais.yaml</code></td><td>Sinais de exemplo (contratação, lançamento, novo diretor, investimento, mudança de preço, expansão) com janela e peso.</td></tr>
-    <tr><td><code>colunas-csv.md</code></td><td>As colunas da planilha de saída e as regras de conferência.</td></tr>
-    <tr><td><code>checklist-lgpd.md</code></td><td>Checklist prático de LGPD para prospecção B2B.</td></tr>
-    <tr><td><code>supressao.csv</code></td><td>Lista de quem pediu para sair (começa vazia).</td></tr>
-  </table></div>
-  <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
-    <a class="btn" href="https://github.com/inematds/prospeccao-por-sinais/archive/refs/heads/main.zip">Baixar o kit (.zip)</a>
-    <a class="btn ghost" href="https://github.com/inematds/prospeccao-por-sinais/tree/main/kit" target="_blank" rel="noopener">Ver a pasta kit/ no GitHub</a>
-  </div>
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para encontrar empresas que deram um sinal público de que podem precisar de você e chegar a quem decide com uma mensagem que cita esse sinal. Para isso, você recebe tudo o que está na lista abaixo. O kit é grátis e fica numa pasta só, com todos os arquivos em português; quem lê as peças é o Claude Code, que pede assinatura paga, e a busca de dados usa a sua conta no Clay.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Regras do agente</strong><span>diz ao Claude Code para pedir seu ok antes de gastar crédito, testar 10 linhas primeiro e nunca enviar nada.</span></div></li>
+<li><div><strong>Prompts dos 7 passos</strong><span>traz um pedido pronto por etapa, da lista de empresas à planilha final, para você controlar cada uma.</span></div></li>
+<li><div><strong>Prompt único com linha de chegada</strong><span>pede a lista inteira de uma vez e diz ao agente o que precisa estar certo na planilha antes de parar.</span></div></li>
+<li><div><strong>Lista de sinais</strong><span>reúne 7 sinais de exemplo, em português, cada um com prazo de validade, peso e como achar; você ajusta à sua oferta.</span></div></li>
+<li><div><strong>Fichas do seu negócio</strong><span>guardam em 6 modelos em português o perfil, a oferta, os casos, as provas, as dúvidas comuns e o tom de voz da empresa.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Exemplo preenchido</strong><span>mostra as 6 fichas prontas, em português, de uma empresa inventada, com um e-mail de exemplo, para você ver como preencher.</span></div></li>
+<li><div><strong>Modelo da planilha de saída</strong><span>explica as 19 colunas da lista final, com exemplos, e quais linhas devem sair ou ser refeitas.</span></div></li>
+<li><div><strong>Checklist da LGPD</strong><span>lista cuidados com a lei de dados pessoais antes, durante e depois do envio; não substitui um advogado.</span></div></li>
+<li><div><strong>Lista de quem pediu para sair</strong><span>guarda e-mail, data e motivo de quem não quer mais contato; vem vazia, e o agente é orientado a respeitar.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="videos"><div class="wrap">

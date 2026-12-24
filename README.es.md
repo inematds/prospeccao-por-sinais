@@ -18,6 +18,33 @@ Guía completa (página de presentación + paso a paso): **https://inematds.gith
 - **Una cuenta en Clay** (plan gratuito o prueba de 14 días).
 - **git** (o descarga el [.zip](https://github.com/inematds/prospeccao-por-sinais/archive/refs/heads/main.zip)) y, solo para la skill opcional de señales, **Node.js** (`npx`).
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Necesitas una suscripción paga de Claude y una cuenta de Clay, que cobra por créditos: el plan gratis da 100 al mes (verificado el 1 de noviembre de 2026). Para enviar los correos, puede haber gastos de dominio y de herramienta de envío.
+
+- **🧠 IA:** Claude Code lee tu contexto, maneja Clay, escribe los mensajes y arma la hoja de cálculo. Esto consume el límite de tu plan de Claude.
+- **⚙️ Programa, sin IA:** El kit es solo de archivos de texto. Descargarlo, completar el contexto, ajustar las señales y revisar la hoja de cálculo a mano no consume IA.
+- **🔌 Servicio externo:** Clay busca empresas, señales, personas y correos, y consume créditos de tu cuenta. La prueba de 14 días da 1.000 créditos.
+
+## Qué incluye el kit
+
+Este kit te ayuda a encontrar empresas que dieron una señal pública de que podrían necesitarte y a llegar a quien toma la decisión con un mensaje que menciona esa señal. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Reglas del agente (en portugués)](kit/CLAUDE.md)**: le indican a Claude Code que pida tu visto bueno antes de gastar créditos, que pruebe primero con 10 filas y que nunca envíe nada.
+- **[Prompts de los 7 pasos (en portugués)](kit/prompts/passo-a-passo.md)**: traen un pedido listo por etapa, desde la lista de empresas hasta la hoja de cálculo final, para que controles cada una.
+- **[Prompt único con línea de meta (en portugués)](kit/prompts/goal-prospeccao.md)**: pide la lista completa de una sola vez y le dice al agente qué debe estar correcto en la hoja de cálculo antes de detenerse.
+- **[Lista de señales](kit/sinais.yaml)**: reúne 7 señales de ejemplo, en portugués, cada una con su plazo de vigencia, su peso y cómo encontrarla; tú la ajustas a tu oferta.
+- **[Fichas de tu negocio](kit/contexto)**: guardan en 6 plantillas en portugués el perfil, la oferta, los casos, las pruebas, las dudas frecuentes y el tono de voz de la empresa.
+
+**Lo que viene incluido**
+
+- **[Ejemplo completado](kit/contexto/exemplo)**: muestra las 6 fichas listas, en portugués, de una empresa inventada, con un correo de ejemplo, para que veas cómo completarlas.
+- **[Plantilla de la hoja de cálculo de salida (en portugués)](kit/colunas-csv.md)**: explica las 19 columnas de la lista final, con ejemplos, y qué filas deben eliminarse o rehacerse.
+- **[Checklist de la LGPD (en portugués)](kit/checklist-lgpd.md)**: enumera los cuidados con la ley de datos personales antes, durante y después del envío; no reemplaza a un abogado.
+- **[Lista de quienes pidieron salir](kit/supressao.csv)**: guarda el correo, la fecha y el motivo de quienes ya no quieren que los contacten; viene vacía, y el agente tiene la instrucción de respetarla.
+
 ## El proceso, de principio a fin
 
 Quién hace qué: 🧠 tú en Claude Code · ⚙️ Clay/script · 🤖 agente (Claude Code trabajando por su cuenta)

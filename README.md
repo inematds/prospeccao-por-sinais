@@ -18,6 +18,33 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/prospeccao
 - **Conta no Clay** (grátis ou teste de 14 dias).
 - **git** (ou baixe o [.zip](https://github.com/inematds/prospeccao-por-sinais/archive/refs/heads/main.zip)) e, só para a skill opcional de sinais, **Node.js** (`npx`).
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você precisa de uma assinatura paga do Claude e de uma conta no Clay, que cobra por créditos: o plano grátis dá 100 por mês (conferido em 1º de novembro de 2026). Para enviar os e-mails, pode haver gasto com domínio e ferramenta de envio.
+
+- **🧠 IA:** O Claude Code lê seu contexto, comanda o Clay, escreve as mensagens e monta a planilha. Isso gasta o limite do seu plano do Claude.
+- **⚙️ Programa, sem IA:** O kit é só de arquivos de texto. Baixar, preencher o contexto, ajustar os sinais e revisar a planilha à mão não gasta IA.
+- **🔌 Serviço externo:** O Clay busca empresas, sinais, pessoas e e-mails e gasta créditos da sua conta. O teste de 14 dias dá 1.000 créditos.
+
+## O que vem no kit
+
+Este kit serve para encontrar empresas que deram um sinal público de que podem precisar de você e chegar a quem decide com uma mensagem que cita esse sinal. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Regras do agente](kit/CLAUDE.md)**: diz ao Claude Code para pedir seu ok antes de gastar crédito, testar 10 linhas primeiro e nunca enviar nada.
+- **[Prompts dos 7 passos](kit/prompts/passo-a-passo.md)**: traz um pedido pronto por etapa, da lista de empresas à planilha final, para você controlar cada uma.
+- **[Prompt único com linha de chegada](kit/prompts/goal-prospeccao.md)**: pede a lista inteira de uma vez e diz ao agente o que precisa estar certo na planilha antes de parar.
+- **[Lista de sinais](kit/sinais.yaml)**: reúne 7 sinais de exemplo, em português, cada um com prazo de validade, peso e como achar; você ajusta à sua oferta.
+- **[Fichas do seu negócio](kit/contexto)**: guardam em 6 modelos em português o perfil, a oferta, os casos, as provas, as dúvidas comuns e o tom de voz da empresa.
+
+**O que vem junto**
+
+- **[Exemplo preenchido](kit/contexto/exemplo)**: mostra as 6 fichas prontas, em português, de uma empresa inventada, com um e-mail de exemplo, para você ver como preencher.
+- **[Modelo da planilha de saída](kit/colunas-csv.md)**: explica as 19 colunas da lista final, com exemplos, e quais linhas devem sair ou ser refeitas.
+- **[Checklist da LGPD](kit/checklist-lgpd.md)**: lista cuidados com a lei de dados pessoais antes, durante e depois do envio; não substitui um advogado.
+- **[Lista de quem pediu para sair](kit/supressao.csv)**: guarda e-mail, data e motivo de quem não quer mais contato; vem vazia, e o agente é orientado a respeitar.
+
 ## O processo, do início ao fim
 
 Quem faz: 🧠 você no Claude Code · ⚙️ Clay/script · 🤖 agente (Claude Code trabalhando sozinho)

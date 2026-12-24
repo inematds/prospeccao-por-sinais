@@ -18,6 +18,33 @@ Full guide (landing page + step-by-step instructions): **https://inematds.github
 - **A Clay account** (free plan or 14-day trial).
 - **git** (or download the [.zip](https://github.com/inematds/prospeccao-por-sinais/archive/refs/heads/main.zip)) and, only for the optional signals skill, **Node.js** (`npx`).
 
+## How much it costs
+
+The guide and the kit are free. You need a paid Claude subscription and a Clay account, which charges by credits: the free plan gives you 100 per month (checked on November 1, 2026). To send the emails, you may have to pay for a domain and a sending tool.
+
+- **🧠 AI:** Claude Code reads your context, runs Clay, writes the messages, and builds the spreadsheet. This uses up your Claude plan's limit.
+- **⚙️ Software, no AI:** The kit is just text files. Downloading it, filling in your context, adjusting the signals, and reviewing the spreadsheet by hand doesn't use any AI.
+- **🔌 External service:** Clay finds companies, signals, people, and emails, and it uses credits from your account. The 14-day trial gives you 1,000 credits.
+
+## What’s in the kit
+
+This kit helps you find companies that have given a public signal that they may need you and reach the decision-maker with a message that mentions that signal. Here’s what you get:
+
+**The main pieces**
+
+- **[Agent rules (in Portuguese)](kit/CLAUDE.md)**: tells Claude Code to ask for your OK before spending credits, test 10 rows first, and never send anything.
+- **[Prompts for the 7 steps (in Portuguese)](kit/prompts/passo-a-passo.md)**: gives you a ready-made prompt for each stage, from the company list to the final spreadsheet, so you control each one.
+- **[Single prompt with a finish line (in Portuguese)](kit/prompts/goal-prospeccao.md)**: asks for the whole list at once and tells the agent what must be right in the spreadsheet before it stops.
+- **[Signal list](kit/sinais.yaml)**: gathers 7 example signals, in Portuguese, each with an expiration date, a weight, and how to find it; you adjust them to your offer.
+- **[Your business context files](kit/contexto)**: store, in 6 templates in Portuguese, your company's profile, offer, case studies, proof points, common questions, and tone of voice.
+
+**What else is included**
+
+- **[Filled-in example](kit/contexto/exemplo)**: shows the 6 context files completed, in Portuguese, for a made-up company, with a sample email, so you can see how to fill them in.
+- **[Output spreadsheet template (in Portuguese)](kit/colunas-csv.md)**: explains the 19 columns of the final list, with examples, and which rows should be removed or redone.
+- **[LGPD checklist (in Portuguese)](kit/checklist-lgpd.md)**: lists precautions to take under Brazil's personal data law before, during, and after sending; it doesn't replace a lawyer.
+- **[Opt-out list](kit/supressao.csv)**: stores the email, date, and reason for anyone who no longer wants to be contacted; it comes empty, and the agent is instructed to honor it.
+
 ## The process, from start to finish
 
 Who does what: 🧠 you in Claude Code · ⚙️ Clay/script · 🤖 agent (Claude Code working on its own)
